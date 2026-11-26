@@ -104,7 +104,7 @@ def main():
     if len(types) < 2 and not args.first_pass:
         parser.error("The full analysis requires at least two post types. Use --first-pass for an input audit.")
     tables = TASK / "tables"
-    images = A3 / "images" / "task1"
+    images = TASK / "images"
     tables.mkdir(parents=True, exist_ok=True)
     images.mkdir(parents=True, exist_ok=True)
 

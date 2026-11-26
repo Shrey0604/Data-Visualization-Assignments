@@ -11,13 +11,13 @@ python -m pip install -r Assignment_3/task1_statistics/requirements.txt
 python Assignment_3/task1_statistics/run_analysis.py
 ```
 
-The script reads the canonical A1 CSV and writes to `Assignment_3/`. Add `--first-pass` to regenerate only the audit, joinable data, pooled summaries and coverage diagnostics, and Figures 1–2. A full run writes all outputs. `--input PATH` is available for another checkout or a validation fixture. Rerun with the canonical CSV before using the supplied report numbers.
+The script reads the canonical A1 CSV and writes to `Assignment_3/task1_statistics/`. Add `--first-pass` to regenerate only the audit, joinable data, pooled summaries and coverage diagnostics, and Figures 1–2. A full run writes all outputs. `--input PATH` is available for another checkout or a validation fixture. Rerun with the canonical CSV before using the supplied report numbers.
 
 Validation used the canonical data from repository revision `9774a498e13256571a2c866b1c205a47f4969d76`, with the exact input checksum in the [preprocessing log](preprocessing_log.md). The DAS732 A3 brief was unavailable in the chat and repository. The deliverables follow the supplied Person 1 requirements, and brief-specific submission requirements remain unverified.
 
 ## Read and integrate
 
-- [Person 1 report section](../report/task1_statistics.md) with four embedded figures and captions.
+- [Person 1 report section](report/task1_statistics.md) with four embedded figures and captions.
 - [Shared data contract](data_contract.md) for measures and joins.
 - [Preprocessing log](preprocessing_log.md) and [feedback log](feedback_log.md).
 - [Demo segment](demo_script.md) and [viva notes](viva_notes.md).

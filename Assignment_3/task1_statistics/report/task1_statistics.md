@@ -6,11 +6,11 @@ Text posts had higher median discussion than links within most eligible subreddi
 
 The analysis uses the canonical A1 clean CSV, which contains 49,266 all-time top posts selected by net score from 50 subreddits. The posts were created from September 2011 through September 2024. The audit found 49,266 unique post IDs, no blank fields, eight zero comment counts, and positive net scores throughout. Every post contributes to both outcomes. The second outcome is the **per-post** ratio `1000 × num_comments / score`. It describes discussion relative to net score. Score is upvotes minus downvotes and serves as a denominator here. A post with zero or negative score would stay in the raw-count analysis and have a missing ratio.
 
-![Figure 1. Pooled comment distributions by post type, in raw counts and relative to net score.](../images/task1/01_pooled_discussion.png)
+![Figure 1. Pooled comment distributions by post type, in raw counts and relative to net score.](../images/01_pooled_discussion.png)
 
 **Figure 1. Pooled distributions.** Horizontal boxes compare medians and middle halves. The 5th–95th percentile whiskers show spread, and axes use a log(1 + value) display with original-unit labels. Links lead on median comments (1,467), followed by video (1,159), text (1,116) and image (755). Text leads relative to net score (55.4 comments per 1,000 net-score units), followed by link (38.3), video (18.5) and image (16.1). The different orders motivate retaining both outcomes. These distributions mix communities and the whiskers describe post-to-post variation.
 
-![Figure 2. Heatmap of post counts for every subreddit and post type.](../images/task1/02_subreddit_coverage.png)
+![Figure 2. Heatmap of post counts for every subreddit and post type.](../images/02_subreddit_coverage.png)
 
 **Figure 2. Coverage for within-subreddit comparisons.** The heatmap shows exact cell counts and highlights cells with at least 20 posts. Of 200 cells, 65 are empty, 43 contain 1–19 posts, and 92 reach 20. Only 27 subreddits have at least two types that meet the cutoff. AskReddit contributes 987 text posts to Figure 1 and has no second type in the corpus. Image–link overlaps in 22 subreddits, while text–video overlaps in two. Empty cells describe the selected top-post lists and give no information about content outside those lists.
 
@@ -22,11 +22,11 @@ Figure 4 includes two pooled benchmarks. The first subtracts the two type median
 
 The 95% percentile bootstrap intervals use 4,000 draws. Each draw resamples posts with replacement within every observed subreddit × type cell at its original size, recomputes the medians, and applies the fixed primary weights. Intervals show how the aggregate varies under within-cell resampling of these posts, treating posts within cells as exchangeable. Each interval covers a single contrast. They leave community selection, eligibility, score-based corpus selection and potential dependence between posts outside the uncertainty calculation. Breadth across communities is assessed using the coverage, sign counts, weight shares and sensitivity checks.
 
-![Figure 3. Normalized median differences for each supported subreddit and content-type pair.](../images/task1/03_within_subreddit_differences.png)
+![Figure 3. Normalized median differences for each supported subreddit and content-type pair.](../images/03_within_subreddit_differences.png)
 
 **Figure 3. Where the gaps agree and vary.** A dot plot keeps one normalized difference visible per eligible subreddit and type pair. Text exceeds link in all nine eligible subreddits and image in all four. Image exceeds link in eight of 22, even though the weighted average favours link. The compressed scale beyond ±5 keeps small and large differences visible. Dots show observed differences with equal visual emphasis. They vary in support, and some pairs have few communities.
 
-![Figure 4. Full and restricted pooled contrasts alongside weighted within-subreddit contrasts with bootstrap intervals.](../images/task1/04_pooled_vs_within.png)
+![Figure 4. Full and restricted pooled contrasts alongside weighted within-subreddit contrasts with bootstrap intervals.](../images/04_pooled_vs_within.png)
 
 **Figure 4. What changes on shared support.** Squares show full-corpus pooled differences, triangles show pooled differences from eligible posts, and circles and lines show within-subreddit weighted estimates and conditional 95% bootstrap intervals. For raw comments, link minus text moves from +351 to −414 on overlap and to −623 within subreddits. For normalized discussion, the link–image difference shrinks from 22.2 in the full corpus to 3.2 within subreddits, in favour of links. The text–video comparison covers only anime and travel, with anime carrying 84% of its weight. Its interval reflects resampling posts in those two communities.
 
@@ -47,4 +47,4 @@ The 95% percentile bootstrap intervals use 4,000 draws. Each draw resamples post
 
 The clearest result in this corpus is that the normalized text advantage over links persists within the eligible communities. Raw text also exceeds link in eight of nine of those subreddits. The varying overlap across pairs rules out a single within-community ranking shared by all 50 subreddits. Topic, era, moderation, audience and time available for comments can still differ among posts in the same subreddit. The ratio uses a snapshot of net score and does not equal a rate per viewer or voting exposure. These comparisons characterize a selected top-post corpus and do not establish what changing a post's format would do.
 
-[Data contract and reproducible outputs](../task1_statistics/README.md) · [First-pass feedback log](../task1_statistics/feedback_log.md)
+[Data contract and reproducible outputs](../README.md) · [First-pass feedback log](../feedback_log.md)
