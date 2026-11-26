@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+Assignment.md
+DAS732-T1-26-27-AI-Disclosure-Statement.docx
+report/AI_declarations.md
