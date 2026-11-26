@@ -1,0 +1,4 @@
+space,check,ari_to_main,subreddit_ami,post_type_ami
+absolute,omit_crossposts,0.5705165298,0.1798496798,0.02434792992
+centered,omit_crossposts,0.6035396336,0.005370690947,0.001659679194
+centered,mean_baseline,0.8514385276,0.003775053623,0.003438241829

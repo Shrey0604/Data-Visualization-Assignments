@@ -1,0 +1,5 @@
+space,field,adjusted_mutual_information
+absolute,subreddit,0.1795026902
+absolute,post_type,0.05228474842
+centered,subreddit,0.00575850945
+centered,post_type,0.00410190005

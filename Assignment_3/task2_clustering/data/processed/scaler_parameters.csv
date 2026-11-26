@@ -1,0 +1,9 @@
+space,feature,mean,sd
+absolute,log_score,10.41070126,1.024068078
+absolute,log_comments,6.972195608,1.127374268
+absolute,upvote_ratio,0.9039631795,0.05607547088
+absolute,log_crossposts,1.571916054,1.158059759
+centered,log_score,0.05885552901,0.3737428663
+centered,log_comments,0.01756110347,0.6890633887
+centered,upvote_ratio,-0.009894247554,0.04834800844
+centered,log_crossposts,-0.04053251702,0.8749920121

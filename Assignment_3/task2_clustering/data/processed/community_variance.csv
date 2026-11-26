@@ -1,0 +1,9 @@
+space,feature,between_subreddit_variance_share
+absolute,log_score,0.8757745291
+absolute,log_comments,0.6294891249
+absolute,upvote_ratio,0.2614753067
+absolute,log_crossposts,0.4588107252
+centered,log_score,0.06734186044
+centered,log_comments,0.008212010245
+centered,upvote_ratio,0.006532416567
+centered,log_crossposts,0.05201176826

@@ -1,0 +1,13 @@
+# Task 2 feedback log
+
+| Stage | Evidence or decision | Consequence for the workflow |
+| --- | --- | --- |
+| Start from A1 and A2 | A1 clustered 50 subreddit summaries. A2 used K-means on 2,000 posts to create edge bundles across seven axes. | Model the four engagement measures at the level of all 49,266 individual posts. |
+| Inspect feature geometry | Score and crossposts have Spearman ρ = 0.65. Crossposts have 21.7% zeros and encode spread, with ρ = 0.10 against upvote ratio. | Use one transformed column per metric and equal marginal scaling. Exclude `cpi`, which reuses score and comments. Check removal of crossposts as an ablation. |
+| Inspect first partition | Between-subreddit mean differences account for 87.6% of log-score and 62.9% of log-comment variance. A1 receives 99.2% of r/listentothis top posts, A2 receives 99.5% of r/memes top posts, and all-post subreddit AMI is 0.180. | Preserve the absolute profiles. Test how the grouping changes when each feature is measured relative to its subreddit’s sampled top posts. |
+| **Feedback loop** | Subtract the within-subreddit median of each transformed feature, including upvote ratio. Then refit the scaler and K-means on the four deviations. | Compare both partitions using the same k, ID joins and evaluation samples. |
+| Choose profile resolution | Across three samples, absolute silhouettes span 0.314–0.317 at k=2 and 0.309–0.314 at k=3. Centered silhouettes span 0.232–0.233 and 0.230–0.237, respectively. The k=2 candidates mainly split engagement volume. With k=3, the low-consensus, discussion-heavy profile emerges alongside a higher-spread profile. The smallest k=3 cluster has at least 22.6% of posts in both runs. | Use k=3 in both iterations for substantive resolution, size and stability. Retain the complete k grid, centroid profiles and seed runs. |
+| Reassess | Subreddit AMI drops to 0.006 and post-type AMI drops from 0.052 to 0.004. Cross-iteration ARI is 0.154. In each fit’s own space, reference silhouette is 0.314 absolute and 0.231 centered. | The second representation yields groups with less community association and more overlap in its native geometry. It answers a relative question. |
+| Check assumptions | Mean baseline gives 0.851 ARI versus the median baseline. Removing spread gives 0.571 and 0.604 ARI relative to the corresponding main fits. | Community association remains low under alternate centering. Profile membership depends materially on including the spread feature. |
+
+The feedback was an analyst inference from observed diagnostics. The four engagement features retain the same conceptual roles in both iterations. The baseline is the median of each sampled subreddit top list, and the fitted labels and baselines are descriptive.

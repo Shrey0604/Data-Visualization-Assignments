@@ -1,0 +1,76 @@
+{
+  "cross_iteration_ari": 0.15420204199761361,
+  "best_one_to_one_match_n": 27431,
+  "best_one_to_one_match_share": 0.5567937319855478,
+  "source": "Assignment_1/data/processed/reddit_top_posts_clean.csv",
+  "source_sha256": "19f9865a3b722a888d1bcd0d1d57dc9cab11f4adb506eb162dc6c29f4a3f9a77",
+  "n_posts": 49266,
+  "n_subreddits": 50,
+  "post_type_counts": {
+    "link": 20184,
+    "image": 13885,
+    "text": 13122,
+    "video": 2075
+  },
+  "zero_counts": {
+    "score": 0,
+    "num_comments": 8,
+    "num_crossposts": 10683
+  },
+  "source_columns": [
+    "id",
+    "title",
+    "score",
+    "upvote_ratio",
+    "num_comments",
+    "created_utc",
+    "subreddit",
+    "subscribers",
+    "permalink",
+    "url",
+    "domain",
+    "num_crossposts",
+    "post_type",
+    "is_nsfw",
+    "source_file",
+    "created_dt",
+    "year",
+    "month",
+    "hour_utc",
+    "era",
+    "title_len",
+    "is_question",
+    "cpi",
+    "domain_class"
+  ],
+  "report_k": {
+    "absolute": 3,
+    "centered": 3
+  },
+  "n_init": 10,
+  "fit_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "silhouette_sample_seeds": [
+    732,
+    733,
+    734
+  ],
+  "silhouette_sample_n": 6000,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}

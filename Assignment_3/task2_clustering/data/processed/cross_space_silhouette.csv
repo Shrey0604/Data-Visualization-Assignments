@@ -1,0 +1,13 @@
+partition,geometry,sample_seed,silhouette
+absolute,absolute,732,0.3135295247
+absolute,absolute,733,0.3092929079
+absolute,absolute,734,0.3141262345
+absolute,centered,732,0.03115620262
+absolute,centered,733,0.03345209823
+absolute,centered,734,0.03022871905
+centered,absolute,732,0.04905874858
+centered,absolute,733,0.04759733997
+centered,absolute,734,0.04490247694
+centered,centered,732,0.2314825541
+centered,centered,733,0.2296228263
+centered,centered,734,0.2374432983
