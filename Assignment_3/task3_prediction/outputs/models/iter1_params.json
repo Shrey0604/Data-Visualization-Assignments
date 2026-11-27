@@ -1,0 +1,24 @@
+{
+  "ridge_alpha": 1.0,
+  "hgb_params": {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20
+  },
+  "hgb_n_iter": 309,
+  "features": [
+    "subreddit",
+    "post_type",
+    "is_question",
+    "is_nsfw",
+    "title_len",
+    "year_frac",
+    "month_sin",
+    "month_cos",
+    "hour_sin",
+    "hour_cos",
+    "weekday_sin",
+    "weekday_cos"
+  ],
+  "cv": "GroupKFold(5, shuffle, seed) on train"
+}

@@ -1,0 +1,8 @@
+# DAS732 A3 — pinned dependencies (same versions as A1; Python 3.13+, developed on 3.14)
+# Install:  python -m pip install -r requirements.txt
+# Teammates: append any extra package your task needs, with a pinned version.
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.1

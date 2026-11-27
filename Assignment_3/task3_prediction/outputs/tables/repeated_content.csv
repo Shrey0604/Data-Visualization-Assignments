@@ -1,0 +1,514 @@
+content_group,n_posts,n_subreddits,subreddits,example_title,split
+15796,22,1,GetMotivated,[image],test
+16882,11,5,LifeProTips;Showerthoughts;gifs;pics;tifu,Reddit is killing third-party applications (and itself). Read more in the comments.,train
+11827,7,1,food,[homemade] macarons,train
+10818,5,5,Futurology;LifeProTips;explainlikeimfive;science;tifu,We call upon Reddit to take action against the rampant Coronavirus misinformation on their website.,val
+11802,5,1,food,[Homemade] Apple Pie,train
+4915,5,5,Documentaries;IAmA;InternetIsBeautiful;books;tifu,"Join the Battle for Net Neutrality!! We need to stop them from allowing ISPs to charge us extra fees to access ebooks, games or anything else!",train
+11886,5,1,food,[Homemade] Chicken Katsu Curry,train
+24411,5,2,memes;wholesomememes,It do be like that,train
+24487,5,2,memes;wholesomememes,Based on a true story,val
+44745,5,1,videos,"Roughly the first five seconds of ""Never Gonna Give You Up"" is now a silent Sony Music title card that displays copyright and licensing information, essentially ruining Rick Rolling",train
+16029,4,1,GetMotivated,[Image] Never give up!,train
+18542,4,1,IAmA,"I’m Bill Gates, co-chair of the Bill & Melinda Gates Foundation. Ask Me Anything.",train
+15323,4,2,gaming;memes,Every time,val
+15779,4,1,GetMotivated,[image]Do your best,train
+11909,4,1,food,[homemade] Tiramisu,train
+11946,4,1,food,[Homemade] Beef Wellington,train
+13730,4,4,Futurology;UpliftingNews;technology;worldnews,"Microsoft Japan’s experiment with 3-day weekend boosts worker productivity by 40 percent - As it turns out, not squeezing employees dry like a sponge is maybe a good thing.",train
+20567,4,1,InternetIsBeautiful,This website points at your pointer. Most pointless website ever,train
+20682,4,1,InternetIsBeautiful,"A time machine radio. Pick a decade, country and what you want to hear and have fun",train
+27350,4,1,Music,"Trey Parker - America, Fuck Yeah! [Rock]",train
+6445,3,1,creepy,hmmm,train
+16019,3,1,GetMotivated,[image] advice,train
+13186,3,2,funny;memes,Change My Mind,train
+15694,3,1,GetMotivated,[Image] We all have to Start somewhere,test
+7505,3,2,InternetIsBeautiful;dataisbeautiful,A bar chart comparing Jeff Bezo's wealth to pretty much everything (it's worth the scrolling),train
+11806,3,1,food,[Homemade] Steak Fajitas,train
+11814,3,1,food,[Homemade] Pepperoni Pizza,val
+11816,3,1,food,[Homemade] Brownies,train
+8907,3,1,Documentaries,Taken for a Ride (1996) - How General Motors conspired with Bridgestone and Standard Oil to dismantle the the electric streetcar system in major US cities to undermine public transportation and promote automobile traffic and bus sales,train
+11844,3,1,food,[I ate] Texas BBQ,train
+8884,3,1,Documentaries,"I have a mental illness, let me die (2017) - Adam Maier-Clayton had a mental condition which caused his body to feel severe physical pain. He fought for those with mental illness to have the right to die in Canada. Adam took his own life in April 2017",train
+8950,3,1,Documentaries,"(1944) After WWII FDR planned to implement a second bill of rights that would include the right to employment with a livable wage, adequate housing, healthcare, and education, but he died before the war ended and the bill was never passed. [2:00]",val
+4981,3,3,books;news;television,CNN's Anthony Bourdain dead at 61,val
+15712,3,1,GetMotivated,[Image] Never give up on healthy habits,val
+5951,3,1,creepy,Dinner,train
+5091,3,2,Futurology;books,'Twaddle': librarians respond to suggestion Amazon should replace libraries - Piece in Forbes magazine said libraries ‘don’t have the same value they used to’ and cost taxpayers too much,train
+11959,3,1,food,[Homemade] Double cheeseburger,train
+11851,3,1,food,[Homemade] Baklava,train
+11921,3,1,food,[Homemade] Croissants,train
+15720,3,1,GetMotivated,[Image] guiding your way out,test
+15890,3,2,GetMotivated;wholesomememes,[Image] Chase your dreams,train
+17711,3,3,history;news;worldnews,"Queen Elizabeth II has died, Buckingham Palace announces",train
+15899,3,1,GetMotivated,[Image] Believe in Yourself,train
+12051,3,1,food,[I ate] Sushi,val
+12072,3,1,food,[Homemade] Sushi,train
+12108,3,1,food,[Homemade] Pizza,test
+20576,3,1,InternetIsBeautiful,Human vocal tract simulator,val
+19106,3,1,IAmA,[AMA Request] John Oliver,test
+20708,3,1,InternetIsBeautiful,“I have read and agree to the Terms” is the biggest lie on the internet. Here's a website that fixes that by summarizing terms of services from sites,train
+21479,3,1,Jokes,"A professor, a CEO, and a janitor are in a forest when they discover a magic fairy.",test
+15750,3,1,GetMotivated,[IMAGE] Never Give Up,train
+24440,3,2,memes;wholesomememes,The trickster,val
+6312,3,1,creepy,The Simpsons,train
+26409,3,3,Music;movies;television,Monty Python star Terry Jones dies aged 77,train
+26596,3,3,movies;news;television,Norm Macdonald Dies: Influential Comedian And Former ‘SNL’ Weekend Update Anchor Was 61,train
+6388,3,1,creepy,...,train
+27698,3,1,Music,DJ Kavinsky - Nightcall [Synthwave],train
+28021,3,1,Music,DJ Shadow - Nobody Speak (Feat. Run The Jewels) [HipHop],train
+12290,3,1,food,[Homemade] Carbonara,val
+45055,3,1,videos,Hal sums up home ownership in 42 seconds,test
+46174,3,1,wholesomememes,true heroes,train
+256,2,2,anime;pics,Russian Ice Skater Evgenia Medvedeva skating to Sailor Moon (xpost r/pics),train
+4207,2,2,aww;sports,A fan for life.,train
+4222,2,1,aww,Jurassic Park Deleted Scene,val
+4355,2,2,aww;sports,The chosen one,train
+4396,2,2,aww;interestingasfuck,It's not unusual for Silverbacks to be affectionate father figures. Shabani just takes that up to 11,train
+4734,2,1,aww,Close enough,train
+4736,2,2,aww;gifs,Living his best life,train
+4793,2,2,aww;funny,mistakes were made,test
+4835,2,2,aww;memes,Seems legit,test
+4922,2,1,books,Kids get a $2 discount if they read a book aloud to their barber while getting their haircut in Michigan,test
+4929,2,1,books,Stephen King: ‘I have outlived most of my critics. It gives me great pleasure’,train
+4932,2,1,books,I hate when the back of a book is devoid of a synopsis and is replaced with critical acclaim,train
+4956,2,1,books,Millennials are the most likely generation of Americans to use public libraries.,train
+4961,2,2,books;worldnews,'Price gouging from Covid': student ebooks costing up to 500% more than in print,train
+4973,2,2,UpliftingNews;books,Dolly Parton donates 100 millionth book to children,train
+5002,2,1,books,J. R. R. Tolkien was born today in 1892. This is what he sounded like as he read and sang his work aloud.,train
+5064,2,1,books,There’s no replacement for the thrill of browsing in a bookstore,test
+5241,2,1,books,Did you get an ebook reader for Christmas? /r/FreeEBOOKS welcomes you :),train
+5370,2,2,books;nottheonion,Stephen King Is Sorry You Feel Like You're Stuck In A Stephen King Novel,train
+5399,2,2,UpliftingNews;books,"Experts know that reading to toddlers & babies, can make a big difference in children’s reading abilities later in school. But does giving away free books to low-income families with young children help with early reading? An analysis of 44 studies of book giveaway programs concludes that it does.",test
+5420,2,2,books;todayilearned,"There is an Icelandic tradition called ""Jólabókaflóð"", where books are exchanged as presents on Christmas Eve and the rest of the night is spent reading them and eating chocolate.",val
+5439,2,1,books,"Bram Stoker's Dracula takes place between May 3rd and November 7th. This newsletter will email you segments of the novel in sync with the story so you can read it in ""real time""!",train
+5648,2,2,books;science,"Americans are happier in states where governments spend more on public goods, among them libraries, parks, highways, natural resources and police protection, a Baylor University study has found.",val
+5697,2,2,books;movies,"Netflix Adapting 'Redwall' Books Into Movies, TV Series",train
+5735,2,2,books;nottheonion,George RR Martin: ‘When I began A Game of Thrones I thought it might be a short story’,train
+5903,2,1,creepy,An eerie underwater cave death warning sign.,train
+6000,2,1,creepy,from beneath,test
+6010,2,2,creepy;gifs,This is horrifying,train
+6031,2,1,creepy,Fungi growing out of a fox’s skull...,val
+6037,2,1,creepy,Stormtrooper under the mask,train
+6046,2,1,creepy,Famine Memorial in Dublin,train
+6244,2,1,creepy,Baba Yaga,val
+6280,2,1,creepy,Teeth in a squid suction cup.,train
+6286,2,1,creepy,Smile.,train
+6424,2,1,creepy,World War I Gas Masks,train
+6560,2,2,creepy;mildlyinteresting,rising out of the grey,train
+6568,2,1,creepy,Krampus,val
+6593,2,2,creepy;gifs,Serious umbrella malfunction,train
+6596,2,2,creepy;gifs,Scarecrow,test
+6646,2,2,creepy;gifs,Smile,test
+6931,2,2,dataisbeautiful;interestingasfuck,Paths of 800 unmanned bicycles being pushed until they fall over,train
+7100,2,1,dataisbeautiful,61% of “Entry-Level” Jobs Require 3+ Years of Experience,test
+8864,2,1,Documentaries,The china they Don't want you To See (2020),train
+8878,2,1,Documentaries,Self Made Man (2006) - Woman lives 18 months as a man and discusses her experience as a man vs a woman and ends up checking into a mental hospital with severe depression [00:18:42],train
+8893,2,1,Documentaries,"Harvested Alive (2017) Since 2003, China has been harvesting organs from live prisoners to create it's thriving transplant industry. Avg wait for a liver in the US? 24-36 MONTHS. Avg wait in China? 14-21 DAYS.",train
+8900,2,1,Documentaries,"Breaking the cycle (2017) The warden of Halden, Norway's most humane prison, tours the U.S. prison system to urge a new approach emphasizing rehabilitation (57:33)",train
+8908,2,1,Documentaries,"The Fake Abortion Clinics Of America (2014) - Women across America who are seeking abortions are accidentally booking appointments at Crisis Pregnancy Centers — pro-life, government-funded religious centers that don't provide abortions, but instead try to talk women out of abortion. [18:03]",val
+8911,2,1,Documentaries,CBC: The real cost of the world's most expensive drug (2015) - Alexion makes a lifesaving drug that costs patients $500K a year. Patients hire PR firm to make a plea to the media not realizing that the PR firm is actually owned by Alexion.,train
+8939,2,1,Documentaries,A Film student let a thief steal his smartphone and followed him for several weeks with a hidden app - This is his film (2016),train
+8958,2,1,Documentaries,"The Night Tulsa Burned (1999):""Black Wall Street"" was the wealthiest Black community in America before being attacked by an angry white mob, killing more than 300 African Americans and burning 40 square blocks of 1,265 African American homes, hospitals, schools, churches, and businesses"".",train
+8971,2,1,Documentaries,"Pakistan's Child Maids: (2018) BBC Our World. Tens of thousands of Pakistani children work as domestic servants in the homes of richer families. They cook, clean and are often violently abused, but those responsible are rarely held to account. [00:23:10]",train
+8986,2,1,Documentaries,"Bride Kidnapping in Kyrgyzstan (2012) - In rural Kyrgyzstan men still marry their women the ""old-fashioned way"": by abducting them off the street and forcing them to be their wife.",train
+9011,2,1,Documentaries,"PBS American Experience ""Civilian Conservation Corps"" (2009) - Considered one of the most successful New Deal programs, the CCC employed millions of young men during the Great Depression, planted more than 3 billion trees, and constructed trails and shelters in more than 800 parks nationwide.",train
+9015,2,1,Documentaries,"Casino Jack and the United States of Money (2010) The incredible true story of powerful lobbyist Jack Abramoff. And as the documentary goes on, you realize, with increasing horror, just how corrupt Congress is.",train
+9027,2,2,Documentaries;movies,"Won't You Be My Neighbor? - Official Trailer (2018) | ""An exploration of the lessons, ethics, and legacy of iconic children's television host, Fred Rogers."" [2.39]",train
+9091,2,2,Documentaries;videos,"Becoming (2019) ""Watch a cell develop and become a complete organism in six minutes of timelapse""",train
+9099,2,1,Documentaries,Five Steps To Tyranny (2000) One of the greatest threats we face are the masses of normal people conditioned to blindly obey authority,train
+9115,2,1,Documentaries,Assassination of Russia (2002) - Russian secret service is caught trying to blow up an apartment building in order to get Putin the presidency [00:42:35],train
+9153,2,1,Documentaries,The Definitive Tiananmen Documentary in 2 parts (1995),test
+9192,2,1,Documentaries,"Repeat After Me (2016) ""A documentary that explores how we repeat trauma. It focuses on the childhoods of significant American politicans. It explores the idea that aggressors were originally victims. And that our 'leaders' are deeply wounded and feel powerless""",train
+9236,2,1,Documentaries,"The Mystery of the Missing Million(2002) - In Japan, a million young men have shut the door on real life. Almost one man in ten in his late teens and early twenties is refusing to leave his home – many do not leave their bedrooms for years on end. (BBC)",train
+9252,2,1,Documentaries,The Patent Scam Intro (2016)- 20 min small businesses fight patent trolls this needs to spread,test
+9266,2,1,Documentaries,"The Story Behind Africa Building ""The Great Green Wall"" (2020) - 8000 km long wall out of trees stretched across the Sahara desert to stop desertification and possibly curb global warming in the long run. [00:12:04]",train
+9321,2,1,Documentaries,"The Day Police Dropped a Bomb On Philadelphia | I Was There (2020) - The bombing was a result of a conflict between the Philadelphia police department and the MOVE organization, the black liberation group in which Ramona belonged. The targeted house was the headquarters of the MOVE group [00:12:28]",train
+9347,2,1,Documentaries,In Search Of A Flat Earth (2020) - best documentary I've seen explaining how Flat Earthers and Qanoners exist[1:16:16],val
+9367,2,1,Documentaries,"Pakistan's Hidden Shame (2017) - In a society where women are hidden from view and young girls deemed untouchable, the bus stations, truck stops and alleyways have become the hunting ground for perverted men to prey on the innocent. [00:46:55]",test
+9374,2,1,Documentaries,Manufacturing Consent: Noam Chomsky and the Media (1992) --- A fascinating look at how media is being used to manipulate public perception,train
+9451,2,1,Documentaries,Sinking of the Concordia (2012) A documentary pieced together with footage taken by passengers on board to give a terrifying overview of what happened during its last hours.,test
+9515,2,1,Documentaries,"The Deadly Sex Trafficking cycle in American Prisons (2018). Prisons have become recruiting grounds for human traffickers, who are targeting incarcerated women and trafficking them out into pimp-controlled prostitution.[32.03]",train
+9520,2,2,Documentaries;technology,John Oliver - Net Neutrality II (2017)(19 min.),test
+9590,2,1,Documentaries,My Life After 44 Years In Prison (2015): 69-year old Otis Johnson learns how much the world has changed since he entered prison at age 25,train
+9642,2,2,Documentaries;videos,Plastic Recycling is an Actual Scam (2021) [00:08:45],val
+9845,2,2,EarthPorn;movies,Don't Let Reddit Kill 3rd Party Apps!,val
+11792,2,1,food,[Homemade] Crunchwrap Supreme,train
+11847,2,1,food,[homemade] French macarons,test
+11854,2,1,food,[Homemade] Ramen,val
+11917,2,1,food,[Homemade] Big Mac,train
+11934,2,1,food,[Homemade] Chocolate chip cookies,test
+11941,2,1,food,[Homemade] Ratatouille,test
+11947,2,1,food,[Homemade] Steak and eggs,train
+11956,2,1,food,[Homemade] English Breakfast,train
+11957,2,1,food,[Homemade] Chicken Noodle Soup,train
+12002,2,1,food,[Homemade] M&M Cookies,test
+12190,2,1,food,[Homemade] Korean Fried Chicken,val
+12199,2,1,food,[Homemade] Pasta,train
+12267,2,1,food,[Homemade] Full English Breakfast,val
+12479,2,1,food,[homemade] breakfast burrito,train
+12561,2,1,food,[homemade] meat and cheese board,train
+12614,2,1,food,[Homemade] Smoked Chicken Wings,train
+13267,2,2,funny;gifs,Haters will say it's fake,train
+13533,2,2,funny;memes,True story,train
+13548,2,2,funny;memes,every single time,train
+13605,2,2,funny;gaming,At least they're honest,train
+13709,2,2,Futurology;news,F.C.C. Announces Plan to Repeal Net Neutrality,test
+13712,2,1,Futurology,"It's time to implement a 4-day workweek, Andrew Yang says. The pandemic has made it important now more than ever.",train
+13728,2,1,Futurology,70% of Americans would support a nationwide mandate requiring that solar panels be installed on all newly built homes. The survey showed that the support for this measure is highest among younger adults.,train
+13754,2,1,Futurology,"The U.S. Is Retreating from Religion - By 2030, say projections, a third of Americans will have no religious preference",train
+13797,2,2,Futurology;UpliftingNews,‘No point in anything else’: Gen Z members flock to climate careers. Colleges offer support as young people aim to devote their lives to battling the crisis.,train
+13804,2,2,Futurology;UpliftingNews,"Connecticut to Require Schools to Teach Climate Change, Becomes One of the First States to Mandate Climate Education",train
+13821,2,2,Futurology;interestingasfuck,Nvidia's new AI can turn any primitive sketch into a photorealistic masterpiece.,test
+13849,2,2,Futurology;technology,TikTok admits to spying on U.S. users as effort to ban the app heats up,train
+13874,2,2,Futurology;UpliftingNews,Billionaire No More: Patagonia Founder Gives Away the Company | Ownership transferred to a trust to ensure the company’s independence and ensure that all of its profits — some $100 million a year — are used to combat climate change and protect undeveloped land around the globe.,train
+13882,2,2,Futurology;UpliftingNews,"A Dutch NGO that has cleaned up 1/1000th of the plastic in the Great Pacific Garbage Patch, says its technology can scale up to eliminate it completely.",train
+13913,2,2,Futurology;technology,Opinion: Don’t Regulate Facial Recognition. Ban It. We are on the verge of a nightmare era of mass surveillance by the state and private companies. It’s not too late to stop it.,test
+13962,2,2,Futurology;technology,White House Bans Paywalls on Taxpayer-Funded Research,val
+13964,2,2,Futurology;worldnews,Mexico wants to decriminalize all drugs and negotiate with the U.S. to do the same,train
+13974,2,2,Futurology;worldnews,"China Invents Rice That Can Grow in Salt Water, Can Feed Over 200 Million People - Scientists in China succeeded in growing the yield of a strain of saltwater-tolerant rice nearly three times their expectation.",train
+14034,2,2,Futurology;UpliftingNews,Belgium approves four-day week and gives employees the right to ignore their bosses after work,train
+14204,2,2,Futurology;worldnews,Coca-Cola Named Most Polluting Brand in Global Plastic Waste Audit,train
+14205,2,2,Futurology;technology,"An AI-Generated Artwork Won First Place at a State Fair Fine Arts Competition, and Artists Are Pissed",train
+14212,2,2,Futurology;science,Duke University researchers show that injecting an ethanol-based gel directly into oral cancer resulted in a 100% cure rate in a hamster model. Ethanol ablation costs less than $5 per treatment. A single injection of their special ethanol-based gel may be sufficient to cure certain types of tumors.,train
+14216,2,2,Futurology;technology,"Due to excessive lobbying from FPL, Florida residents without power due to the hurricane are not permitted to use their own solar panels",train
+14280,2,2,Futurology;worldnews,Scotland to be first country to have universal free period products,val
+14313,2,2,Futurology;worldnews,Spain implements guaranteed minimum income.,train
+14316,2,2,Futurology;UpliftingNews,"The world's largest furniture retailer IKEA has revealed that 70% of the materials used to make its products during 2018 were either renewable or recycled, as it strives to reach the 100% mark by 2030.",train
+14326,2,2,Futurology;worldnews,"Time has come for four-day week, say European politicians",test
+14328,2,2,Futurology;technology,"Russian attempts to 'weaponise' energy may fast-track Europe's shift to renewables, after initial pain",train
+14330,2,2,Futurology;technology,Mark Zuckerberg is creating a future that looks like a worse version of the world we already have,val
+14337,2,2,Futurology;technology,Should we recognize privacy as a human right?,train
+14342,2,2,Futurology;technology,Brain Implant Translates Paralyzed Man's Thoughts Into Text With 94% Accuracy,train
+14377,2,2,Futurology;technology,"Remote Work Is Poised to Devastate America’s Cities In order to survive, cities must let developers convert office buildings into housing.",test
+14382,2,2,Futurology;science,"Insect 'apocalypse' in U.S. driven by 50x increase in toxic pesticides - Neonics are like a new DDT, except they are a thousand times more toxic to bees than DDT was.",train
+14391,2,2,Futurology;worldnews,"Japan proposes four-day working week to improve work-life balance - The Japanese government has just unveiled its annual economic policy guidelines, which include new recommendations that companies permit their staff to opt to work four days a week instead of the typical five.",train
+14426,2,2,Futurology;todayilearned,"Synthetic diamonds from China have pushed prices down and forced De Beers to invest millions of dollars on methods to identify them. Even the most experienced diamantaire’s in the world can’t tell. Created in labs in a matter of weeks, synthetic diamonds are chemically identical to the real thing.",train
+14448,2,2,Futurology;UpliftingNews,"Princeton will cover all tuition costs for most families making under $100,000 a year, after getting rid of student loans",val
+14458,2,2,Futurology;news,"Nestlé cannot claim bottled water is 'essential public service', court rules, ensuring future public access to water: “In the context of the larger question, ‘Who owns the water?’ – in this round, the state and public do, because selling containerized water for profit is simply private, not public”",train
+14492,2,2,Futurology;worldnews,"The world's fastest supercomputer identified 77 chemicals that could stop coronavirus from spreading, a crucial step toward a vaccine",train
+14526,2,2,Futurology;InternetIsBeautiful,Remote work should be here to stay: Telecommuting has saved the average American 8.6 days of time stuck in traffic this past year during the pandemic,train
+14536,2,2,Futurology;worldnews,‘Dictatorships often start in the face of a threat’: UN privacy chief warns against long-lasting theft of freedoms amid coronavirus surveillance,test
+14577,2,2,Futurology;technology,"Amazon’s Roomba Deal Is Really About Mapping Your Home. In buying iRobot, the e-commerce titan gets a data collection machine that comes with a vacuum.",val
+14610,2,2,Futurology;movies,"Keanu Reeves Says Deepfakes Are Scary, Confirms His Film Contracts Ban Digital Edits to His Acting",test
+14629,2,2,Futurology;UpliftingNews,"2019 has been the best year in global history. Child mortality is at its lowest ever. Every day 170,000 people moved out of extreme poverty, 325,000 people got their first access to electricity, 200,000 got piped water for the first time & 650,000 went online",train
+14669,2,2,Futurology;science,"The falling birth rate in the U.S. is not due to less desire to have children — Young Americans haven’t changed the number of children they intend to have in decades, study finds. Young people’s concern about future may be delaying parenthood.",train
+14685,2,2,Futurology;worldnews,"Coca-Cola, Pepsi and Nestlé named top plastic polluters for third year in a row",test
+14784,2,1,gaming,The Stride of Pride,train
+14797,2,1,gaming,The struggle of having a job,train
+14903,2,2,gaming;technology,Congress has set out a bill to stop the FCC taking away our internet. PLEASE SPREAD THIS AS MUCH AS YOU CAN.,train
+14941,2,1,gaming,Press F to Pay Respects.,train
+15017,2,1,gaming,Who would win?,train
+15054,2,2,gaming;memes,skip skip skip,train
+15114,2,1,gaming,Iwata truly was an amazing man,train
+15131,2,1,gaming,rate my setup,train
+15143,2,1,gaming,I always got stuck at this part...,train
+15467,2,2,gaming;memes,There's always that one guy,train
+15500,2,1,gaming,"If you strike me down, I shall become more powerful than you can possibly imagine. [BOTW]",train
+15658,2,2,gaming;gifs,How dare you!,val
+15685,2,1,GetMotivated,[Image] Jonah Hill on doing stuff that used to make you insecure.,test
+15689,2,2,GetMotivated;wholesomememes,"[Image]If you change the way you look at things, the things you look at change",val
+15695,2,1,GetMotivated,"[Image] No matter how tough your life is, there is always time for change",train
+15714,2,1,GetMotivated,[Image] Perspective,train
+15723,2,1,GetMotivated,[Image] Pulling the Door,train
+15726,2,1,GetMotivated,[IMAGE] The last two runners in the Pittsburgh Marathon not letting each other quit. Obtain your goal no matter what.,val
+15740,2,1,GetMotivated,[Image] Sophie Scholl's last words,train
+15744,2,1,GetMotivated,"[Image] This could be you. Never let a ""disability"" or anyone else hold you back. Achieve. [x post from r/BlackPeopleTwitter]",train
+15749,2,1,GetMotivated,[Image]Never give up on your dreams,train
+15755,2,1,GetMotivated,[image] Broken but not useless,train
+15767,2,1,GetMotivated,[IMAGE] Help Yourself,train
+15786,2,1,GetMotivated,[Image] Embarrassment is the cost of entry,val
+15800,2,1,GetMotivated,"[Image] ""No matter what happens in life; you can always start over.""",train
+15808,2,1,GetMotivated,[image] Who says you need it all?,train
+15810,2,1,GetMotivated,[Image] You're NOT a loser.,train
+15821,2,1,GetMotivated,[Image] you still have time,train
+15822,2,1,GetMotivated,[image] keep that in mind,train
+15824,2,1,GetMotivated,[Image] The finish line don't have an expiration date,val
+15873,2,1,GetMotivated,[Image] Getting Started,test
+15879,2,1,GetMotivated,[Image] support your friends,train
+15902,2,1,GetMotivated,[image] just start,train
+15911,2,1,GetMotivated,[Image] Just be,val
+15946,2,1,GetMotivated,"[TEXT] ""...it's okay if that person is you""",train
+15983,2,1,GetMotivated,"[image] Find Your Passion. Burnt out with corporate America, picked up a saw and carved a mushroom . 12 years later...",train
+16141,2,1,GetMotivated,"[Text] ""Discipline is choosing between what you want NOW and what you want MOST"". Impulse is the enemy of success.",train
+16321,2,1,GetMotivated,[Image] Don't fear failure,train
+16343,2,2,GetMotivated;wholesomememes,[Image] You matter,train
+16349,2,1,GetMotivated,[Image] Spotted on a bridge over a busy road near my university,val
+16410,2,1,GetMotivated,[Image] stay strong!,train
+16644,2,2,gifs;sports,Finishing 3rd while carrying the camera rig is just showing off.,train
+16690,2,2,gifs;sports,Coach puts on his professional face,val
+16783,2,2,gifs;sports,Will you be my Valentine?,train
+17035,2,1,gifs,Blind skater lines up for a 50/50,train
+17160,2,2,gifs;interestingasfuck,"Russian tennis player Andrey Rublev writes ""No war please"" on the camera following his advancement to the final in Dubai.",train
+17550,2,1,history,We are not here to help you with your End of Term papers.,test
+17838,2,1,history,Diary entries of a German solider during the Battle of Stalingrad,val
+17893,2,2,InternetIsBeautiful;history,Animated map showing everyone to immigrate to the U.S. since 1820,train
+18214,2,1,history,"No, we aren't going to write your essays for you.",test
+18646,2,1,IAmA,I'm Marques Brownlee (aka MKBHD) and I make tech videos on YouTube. AMA!,train
+18841,2,1,IAmA,[AMA Request] Elon Musk,train
+19006,2,1,IAmA,We are the Microsoft Excel team - Ask Us Anything!,train
+19537,2,1,interestingasfuck,"In 1930 the Indiana Bell building was rotated 90°. Over a month, the 22-million-pound structure was moved 15 inch/hr... all while 600 employees still worked there. There was no interruption to gas, heat, electricity, water, sewage, or the telephone service they provided. No one inside felt it move.",train
+19560,2,2,interestingasfuck;space,"Saturn through my 6"" telescope",train
+19712,2,1,interestingasfuck,"Saying goodbye to a species, the very last male Northern White Rhino. A powerful photo of 2018.",train
+19796,2,1,interestingasfuck,"Video footage of Swastika blown up by U.S. Army in Nuremberg, 1945",train
+19799,2,1,interestingasfuck,Victorian England (1901),train
+19841,2,1,interestingasfuck,A lady showing what it's like to live in a place with the Northern Lights in your backyard,test
+19964,2,2,interestingasfuck;pics,"In 2009, George W. Bush invited President-elect Obama and all former presidents for lunch",val
+20023,2,1,interestingasfuck,Dirt Sticks to Sweat. Deep scars don’t regenerate with sweat glans and thus dirt doesn’t stick to it,test
+20182,2,1,interestingasfuck,"This was the first ever design of Voldemort, which many find far more terrifying",train
+20184,2,2,interestingasfuck;sports,"Olympic Gold Medalist, Katie Ledecky, swims with a glass of chocolate milk on her head",train
+20215,2,2,OldSchoolCool;interestingasfuck,"George Lucas before CGI, 1984",val
+20337,2,1,interestingasfuck,This is what an oasis in Libya looks like,val
+20502,2,1,InternetIsBeautiful,Select a muscle and it provides you with exercises to workout the selected muscle,val
+20518,2,1,InternetIsBeautiful,A site that directs you to Twitch Steams with no audience,test
+20525,2,1,InternetIsBeautiful,IBM has a website where you can write experiments that will run on an actual quantum computer.,test
+20538,2,1,InternetIsBeautiful,This website lets you drive around in dozens of cities—from Berlin to Beijing—while listening to the local radio.,test
+20549,2,1,InternetIsBeautiful,Ruin My Search History - Ruin your Google search history with a single click,train
+20553,2,1,InternetIsBeautiful,"717 gigapixel resolution picture of painting ""The Nightwatch"". The highest resolution ever taken of artwork. Zoom as much as you can.",train
+20564,2,1,InternetIsBeautiful,"An interactive map of Reddit's /r/place, with information to each artwork of the canvas.",val
+45260,2,1,videos,"After the events of 9/11, The Queen ordered the Royal Guard to break centuries-old tradition dating back to 1660 and play the US national anthem during the Changing of the Guard. Attempting to provide some comfort to Americans stranded in London.",test
+43899,2,2,UpliftingNews;worldnews,France to make vaccination mandatory from 2018 as it is 'unacceptable children are still dying of measles',val
+20577,2,1,InternetIsBeautiful,For my cakeday I created a quick tool to show you the reddit homepage from the day you created your account,train
+20608,2,1,InternetIsBeautiful,"""Listen to Wikipedia"": a musical site that plays a note for every single Wikipedia edit as they happen, varying based on size and type",train
+20614,2,1,InternetIsBeautiful,Draw a line and let the planet complete the picture,train
+20626,2,1,InternetIsBeautiful,Laws of UX can help anyone understand web design principles for the sites we use everyday,test
+20635,2,1,InternetIsBeautiful,Fluid simulation,train
+20637,2,1,InternetIsBeautiful,"This website lets you use Winamp in your browser, just like the 90s.",train
+20646,2,2,InternetIsBeautiful;space,I made a page that lets you launch an asteroid at Earth and see the effects,test
+20659,2,1,InternetIsBeautiful,"Rubiksolve, a website to help you solve a rubiks cube. Just tell it where all the colors are, and it gives a solution less than 20 steps long.",test
+20661,2,1,InternetIsBeautiful,"This Word Does Not Exist, an AI making seemingly real words that don't actually exist.",train
+20670,2,1,InternetIsBeautiful,"A site with 1554 free and incredibly well presented calculators, for everything",train
+20677,2,1,InternetIsBeautiful,"This website is entirely made of audio for relaxation purpose, meditation, stress-relief, and to ease anxiety.",train
+257,2,1,anime,"""Horimiya"" new key visual",test
+20692,2,1,InternetIsBeautiful,a simple toy website with Bongo Cat,val
+262,2,1,anime,Drew Nezuko! [Kimetsu no Yaiba],train
+20720,2,1,InternetIsBeautiful,Have fun with gravity.,train
+20749,2,1,InternetIsBeautiful,A WebGL powered water simulator you can play with in your browser,train
+20787,2,1,InternetIsBeautiful,Star Wars Intro Creator,train
+20789,2,1,InternetIsBeautiful,"I made an interactive visualization tool that can trace a raindrop's flow path from anywhere in the contiguous United States, using USGS data. I thought you all might be interested in checking it out.",train
+20799,2,1,InternetIsBeautiful,A website that lets you practice typing by retyping classic literature,train
+20877,2,1,InternetIsBeautiful,"An chronological guide about all the places Johnny Cash has been to in the song ""I've Been Everywhere""",train
+20993,2,1,InternetIsBeautiful,Infinite scroll through 65k Winamp skins with instant search and in-browser interactive preview,train
+21061,2,1,InternetIsBeautiful,Killed by Google,train
+21113,2,1,InternetIsBeautiful,Cool 90s website,train
+21114,2,1,InternetIsBeautiful,The Deep Sea - An interactive visualization of the depths of the ocean and the creatures within,val
+21400,2,1,Jokes,How many Trump supporters does it take to change a lightbulb?,train
+21412,2,1,Jokes,"Call me a racist if you want, but south of the border is a sea of violence, corruption and stupidity I wouldn't touch with a ten foot pole.",train
+21427,2,1,Jokes,My girlfriend dressed up as a policewoman and told me I was under arrest on suspicion of being good in bed.,train
+21431,2,1,Jokes,"An attractive young woman on a flight from Ireland asked the priest beside her, ""Father, may I ask a favor?""",val
+21433,2,1,Jokes,"A lost dog strays into a jungle. A lion sees this from a distance and says with caution ""this guy looks edible, never seen his kind before"".",train
+21439,2,1,Jokes,"My wife says if this post gets over 1000 upvotes, I can get anal.",train
+21444,2,1,Jokes,"My girlfriend borrowed $100 from me. After 3years, when we separated, she returned exactly $100.",train
+21446,2,1,Jokes,My dad said people shouldn't get ribbons just for participating because it rewards them for losing.,train
+21447,2,1,Jokes,"A man’s walking home late at night when he sees a woman in the shadows. “Twenty bucks,” she says. He’s never been with a prostitute before, but he decides what the hell.",train
+21448,2,1,Jokes,"Guy : Doctor, my Girlfriend is pregnant but we always use protection and the rubber never broke. How is it possible?",train
+21454,2,1,Jokes,[Serious] Just a reminder to be careful when telling jokes that may be offensive.,train
+21464,2,1,Jokes,I asked my wife if I was the only one she's been with.,train
+21471,2,1,Jokes,"As an Aussie, Americans are always asking me where in Australia there *isn’t* something trying to kill you...",test
+21477,2,1,Jokes,An infinite number of mathematicians walk into a bar,train
+271,2,1,anime,"""Attack on Titan Final Season"" New Key Visual",train
+21482,2,1,Jokes,CAN ADMINS OF THIS SUBREDDIT REDDIT DO A BETTER JOB OF MONITORING WHO IS ALLOWED IN HERE PLEASE?!,train
+21508,2,1,Jokes,"A woman, cranky because her husband was late coming home again, decided to leave a note, saying, ""I've had enough and have left you. Don't bother coming after me.”",train
+21515,2,1,Jokes,"Professor X asks a girl, ""what is your mutant power?""",train
+21518,2,1,Jokes,"A soldier ran up to a nun. Out of breath he asked, “Please, may I hide under your skirt. I’ll explain later.”",val
+21523,2,1,Jokes,My Chinese waiter thinks all white people look alike and gave my food to the wrong customer,test
+21539,2,1,Jokes,I walked in on my girlfriend having sex with her personal trainer.,train
+21553,2,1,Jokes,"A housewife takes a lover during the day, while her husband is at work. Not aware that 9 year old son was hiding in the closet. Her husband came home unexpectedly, so she hid her lover in the closet. The boy now has company.",train
+21568,2,1,Jokes,I got fired from my job because I kept asking my customers whether they would prefer “Smoking” or “Non-smoking”.,train
+21651,2,1,Jokes,Told my wife I was so stressed that only a blowjob would help.,train
+21688,2,1,Jokes,Steve Jobs would have made a better president than Donald Trump...,train
+21692,2,1,Jokes,"I hate that SEPTember, OCTober, NOVember, and DECember aren't the 7th, 8th, 9th, and 10th months......",val
+21744,2,1,Jokes,"When Jane first met Tarzan in the jungle, she was instantly attracted to him and during her questions about his life, she asked him if he had ever had sex. ""Tarzan not know sex."" he replied.",val
+21748,2,1,Jokes,Do you know how to avoid clickbait?,train
+21780,2,1,Jokes,A husband notices his wife’s hearing is deteriorating and decides to visit her doctor for advice.,val
+21783,2,1,Jokes,My wife left me because I am insecure,val
+21784,2,1,Jokes,Give a Man a Fish and You Will Feed Him for a Day.,test
+21830,2,1,Jokes,"A guy goes to Las Vegas to gamble And he loses all his money. He doesn't even have enough for a cab, but he flagged one down anyway. He explained to the driver that he would pay him back next time and gave him his phone number, but the driver told him, ""Get the fuck out of my cab.""",train
+21870,2,1,Jokes,The best years of my life were spent in the arms of another man's wife...,train
+21882,2,1,Jokes,What do you call it when two transgender midgets have sex?,train
+22054,2,1,Jokes,What is a pirate's least favorite letter?,train
+22359,2,1,LifeProTips,"LPT: Just because you did something wrong in the past, doesn’t mean you can’t advocate against it now. It doesn’t make you a hypocrite. You grew. Don’t let people use your past to invalidate your current mindset. Growth is a concept. Embrace it.",train
+22367,2,1,LifeProTips,LPT: in college it is much better to be friends with the people who have the party house than it is to live at the party house.,train
+22370,2,1,LifeProTips,"LPT: After a bad break up, do 10 things that your ex would never do with you. You'll feel better and realize how much of yourself was being held back.",train
+22423,2,1,LifeProTips,"LPT: If you want to learn a new language, figure out the 100 most frequently used words and start with them. Those words make up about 50% of everyday speech, and should be a very solid basis.",train
+22424,2,1,LifeProTips,LPT: Librarians aren't just random people who work at libraries they are professional researchers there to help you find a place to start researching on any topic.,val
+22471,2,1,LifeProTips,"LPT: ""Do you know why I pulled you over?"" Translates from cop speak as ""Are you stupid enough to incriminate yourself for my benefit?""",test
+22518,2,1,LifeProTips,"LPT: When handling firearms, always assume there is a bullet in the chamber. Even if the gun leaves your sight for a second, next time you pick it up just assume a bullet magically got into the chamber.",test
+22594,2,1,LifeProTips,"LPT: If the IRS calls you, it is a scam. The IRS will always start contact you through the US Postal Service.",train
+22857,2,1,LifeProTips,"LPT: when making nachos, put a tortilla underneath your chips to turn leftover toppings into a taco.",train
+23020,2,1,LifeProTips,"LPT: If you're at a hotel and have to call 911, call from the hotel phone. The front desk is immediately alerted of your emergency call and will also check in on you to make sure things are ok. Source: I used to work in hotels.",val
+23326,2,2,Music;listentothis,The FCC is about to kill net neutrality. We’re protesting nationwide on Dec 7th to stop them.,train
+23327,2,1,listentothis,"The FCC is expected to announce a vote to gut net neutrality rules the day before Thanksgiving. Only a big burst of phone calls to Congress can stop them from allowing ISPs to charge us extra fees to access sites, apps, games, and especially the music we all love. [discussion]",train
+23347,2,1,listentothis,No BS! Brass Band -- 3 AM Bounce [Brass/Hip-hop/BRASS] (2016),train
+23370,2,1,listentothis,Hairy Soul Man -- Fuck Everything [Soul] 2017,test
+23383,2,1,listentothis,"[Discussion] Right now, what songs are you repeating? No such thing as a guilty pleasure, release-date, or genre -- doesn't matter. What songs are you playing 2-3 times in a row right now? I want to hear them.",val
+23459,2,1,listentothis,Japanese Folk Metal - Ōeyama no Tsuki [Folk Metal] (2018),train
+23524,2,1,listentothis,Dune Rain -- Fading Memories [Sad lofi / electronic] (2018),train
+23542,2,1,listentothis,"Super Cassette - Be Gay, Do Drugs, Hail Satan [garage pop] (2020)",train
+23630,2,1,listentothis,Else -- Zephyr [Electronic] (2015),train
+23665,2,1,listentothis,おとぼけビ～バ～Otoboke Beaver - Don't Light My Fire [Hardcore Punk],train
+23690,2,1,listentothis,There Is No Mountain - My Shadow [Indie Pop] (2018),val
+23749,2,1,listentothis,mitsume -- Akogare [indie j-rock/new wave] (2016),train
+24129,2,1,listentothis,Breathe. - Are You All Good? [R&B / Soul],train
+24323,2,1,memes,Always has been,train
+24343,2,2,memes;wholesomememes,It really do be like that,train
+631,2,2,anime;movies,"Isao Takahata, Studio Ghibli Co-founder and Director of Grave of the Fireflies (and several other films) has passed away",train
+24418,2,2,memes;wholesomememes,For real though,train
+24430,2,1,memes,simpler times,train
+829,2,1,anime,"""Otherside Picnic"" new key visual",train
+24444,2,1,memes,It's enough to make a grown man cry,train
+24476,2,1,memes,Fair enough,train
+1504,2,1,Art,"Untitled, watercolour, me, 2020",train
+24612,2,1,memes,This is big brain time,train
+24653,2,1,memes,Poor Guy,train
+24760,2,1,memes,Ah shit here we go again,train
+24855,2,2,memes;wholesomememes,Thank goodness,test
+26246,2,2,movies;news,‘Black Panther’ actor Chadwick Boseman dies at 43 after 4-year fight with colon cancer,train
+26351,2,2,movies;television,"Actor Danny Masterson Charged With Raping 3 Women, Faces 45 Years In Prison",train
+1698,2,1,Art,"Modern graces, Snegwy, photography, 2024",train
+26471,2,2,movies;television,Coronavirus Hits ‘Elvis Presley’ Film; Tom Hanks & Rita Wilson Bit By The Bug,train
+26493,2,1,movies,Official Poster for Wes Anderson’s ‘Asteroid City’,val
+26544,2,1,movies,Official Poster for Christopher Nolan's 'Oppenheimer',val
+26553,2,2,movies;television,"Jessica Walter Dead: ‘Arrested Development,’ ‘Archer’ Actress Was 80",test
+2074,2,1,AskReddit,"Have you ever woke up in the middle of a dream and the dream was so interesting that you wanted to go back to sleep to see the end of it? If so, what was the dream?",train
+26671,2,1,movies,New Poster for 'Bill and Ted Face the Music',train
+26796,2,1,movies,New Poster for Jordan Peele’s ‘Us’,train
+26856,2,2,Music;movies,Meat Loaf Dies: ‘Bat Out Of Hell’ Singer & ‘Rocky Horror Picture Show’ Actor Was 74,train
+27139,2,1,movies,"Andy Serkis rallying for performance capture actors, calling for the greater protection of rights & pay for digital performers.",train
+27252,2,2,Music;nottheonion,"Dr. Dre Boasts About Daughter Getting Into USC ‘All on Her Own,’ Then Remembers $70 Million Donation and Deletes Twitter Post",val
+27264,2,1,Music,Dead Kennedys - Nazi Punks Fuck Off [Punk],train
+27306,2,1,Music,Green Day - American Idiot [Rock],train
+2137,2,1,AskReddit,"Adults of Reddit, what is something every Teenager needs to know?",train
+27417,2,1,Music,Israel Kamakawiwo'ole's - Somewhere Over the Rainbow [Hawaii] has exceeded 1 billion YT listens,test
+27458,2,2,Music;news,"Aretha Franklin dies in Detroit, surrounded by family and friends",train
+27493,2,2,Music;videos,Rick Astley - Never Gonna Give You Up [pop],test
+27528,2,1,Music,Chip Skylark - My Shiny Teeth and Me [Pop],val
+27598,2,2,Music;todayilearned,"When 84 years old, Harvard Professor Tom Lehrer was asked by 2 Chainz for permission to sample a song he wrote 60 years ago. His response: ""As sole copyright owner of 'The Old Dope Peddler', I grant you motherfuckers permission to do this. Please give my regards to Mr. Chainz, or may I call him 2?""",val
+27624,2,1,Music,Coachella’s parent company is donating major cash to a political organization pushing anti-abortion agenda,train
+27685,2,2,Music;technology,Blink-182 Tickets Are So Expensive Because Ticketmaster Is a Disastrous Monopoly and Now Everyone Pays Ticket Broker Prices | Or: Why You Are Never Getting An Inexpensive Ticket to a Popular Concert Ever Again,train
+2300,2,1,AskReddit,What free software is so good you can't believe it's free?,test
+27747,2,2,Music;technology,"Taylor Swift Ticket Sales Crash Ticketmaster, Ignite Fan Backlash, Renew Calls To Break Up Service: “Ticketmaster Is A Monopoly”",train
+27793,2,1,Music,The Darkness - I Believe In A Thing Called Love [Rock],val
+27883,2,1,Music,Tame Impala - The Less I Know The Better [Psychedelic Rock],train
+27895,2,2,Music;nottheonion,Wisconsin 1st graders were told they couldn't sing 'Rainbowland' by Dolly Parton and Miley Cyrus because it was too controversial. The song is about accepting others.,train
+28009,2,1,Music,Kenny Loggins - Danger Zone [Rock],test
+2549,2,1,AskReddit,What sounds like fiction but is actually a real historical event?,val
+28035,2,1,Music,Dio - Holy Diver [Heavy Metal],train
+28050,2,1,Music,"Prince, Tom Petty, Steve Winwood, Jeff Lynne, Others - While My Guitar Gently Weeps [Rock]",train
+28081,2,2,Music;videos,"Earth, Wind & Fire - September [Funk]",train
+28090,2,2,Music;videos,Lemmy gives advice to a black kid who is being picked on for liking metal {non-music video},train
+28159,2,2,Music;todayilearned,Yesterday was the 195th anniversary of the debut of Beethoven's Ninth Symphony. A piece of music that changed the world.,train
+28230,2,2,news;technology,Net Neutrality Overturned,val
+28254,2,2,news;worldnews,"Underage girl forced to have sex with Prince Andrew, US court document claims",train
+28258,2,2,news;nottheonion,Pregnant Texas woman driving in HOV lane told police her unborn child counted as a passenger,train
+28262,2,2,news;nottheonion,Fox News publishes digitally altered and misleading images of Seattle demonstrations,train
+28270,2,2,news;nottheonion,Gay men have taken over the Proud Boys Twitter hashtag,test
+28282,2,2,news;worldnews,Italy bans unvaccinated children from school,train
+28287,2,2,news;technology,Comcast quietly drops promise not to charge tolls for Internet fast lanes,train
+28314,2,2,news;technology,Parler CEO Says Service Dropped By “Every Vendor” Could End Business,val
+28373,2,2,UpliftingNews;news,Hospitals Sued to Keep Prices Secret. They Lost.,test
+28375,2,2,news;nottheonion,"Texas judge interrupts jury, says God told him defendant is not guilty",train
+28378,2,2,news;nottheonion,Alaska snow crab season canceled as officials investigate disappearance of an estimated 1 billion crabs,test
+28396,2,2,news;nottheonion,"Texan files $1 billion class-action lawsuit after receiving $9,000 electric bill",train
+28449,2,2,news;nottheonion,DC Police Find 5 Fetuses in Home of Anti-Abortion Activist Lauren Handy,val
+28458,2,2,UpliftingNews;news,"Biden cancels $10,000 in federal student loan debt for most borrowers",train
+28472,2,2,UpliftingNews;news,California to become 1st state to offer free school lunches for all students,train
+28636,2,2,news;nottheonion,Texas school district makes masks part of dress code to get around Gov. Abbott's order,train
+28647,2,2,UpliftingNews;news,US Farmers win right to repair John Deere equipment,val
+28730,2,2,UpliftingNews;news,"Japanese woman turns 117 years old, extends record as world's oldest person",train
+28804,2,2,news;technology,"Verizon VP jokes at planting a 'brainwashed' FCC chairman, Ajit Pai says 'awesome'",train
+28846,2,2,UpliftingNews;news,A Kentucky tattoo shop is offering to cover up hate and gang symbols for free,train
+28854,2,2,news;nottheonion,Ambien-maker to Roseanne: Racism is not a side effect of our drug,train
+28855,2,2,UpliftingNews;news,A Florida man just paid off the past dues for 114 families at risk of having their utilities shut off,train
+28866,2,2,news;sports,"Muhammad Ali, 'The Greatest of All Time', Dead at 74",test
+28939,2,2,news;technology,"‘Hey Siri, I’m getting pulled over’: iPhone feature will record police interaction, send location",test
+29137,2,2,news;technology,Ivanka Trump used a personal email account to send hundreds of emails about government business last year,val
+29203,2,1,NoStupidQuestions,Am I the only one that thinks novels should have a page near the back that lists all the main characters and a brief synopsis so that i am not constantly flipping through pages to figure out who someone is?,train
+29204,2,1,NoStupidQuestions,Do any of you ever google a question and add “reddit” after the question because surprisingly reddit will get you straight to the answer rather than having to go through an annoying spammy website?,val
+29290,2,1,NoStupidQuestions,"Does anyone else press ""later"" every time when an app asks you to rate it because ""never ask again"" sounds too harsh?",train
+29344,2,1,NoStupidQuestions,"Parents with twins, are you 100% sure that both kids have the same name that they started off with?",train
+29413,2,1,NoStupidQuestions,Are black people in Canada called African Canadians?,val
+30032,2,1,NoStupidQuestions,"If someone owns a piece of land, how deep does their ownership go? Do they own it all the way to the center of the earth?",train
+30190,2,2,nottheonion;worldnews,"People no longer believe working hard will lead to a better life, survey shows",train
+30237,2,2,nottheonion;videos,"EA: They’re not loot boxes, they’re “surprise mechanics,” and they’re “quite ethical”",train
+30413,2,2,nottheonion;worldnews,Sandwiches in Subway 'too sugary to meet legal definition of being bread',train
+30479,2,2,nottheonion;technology,"AT&T lobbies against nationwide fiber, says 10Mbps uploads are good enough",train
+30507,2,2,nottheonion;technology,"People return to offices, productivity plunges",test
+30555,2,2,UpliftingNews;nottheonion,Medical Fetish Site Donates Entire Stock of Scrubs After Being Contacted by 'Desperate' Health Officials,val
+30718,2,2,nottheonion;worldnews,30 Taliban militants killed in explosion during bomb-making class,train
+30757,2,2,nottheonion;technology,Boeing whistleblower found dead in US,train
+30868,2,2,nottheonion;worldnews,Russian opposition leader Alexey Navalny dupes spy into revealing how he was poisoned,train
+31017,2,2,nottheonion;technology,Google tracked his bike ride past a burglarized home. That made him a suspect.,train
+31102,2,2,nottheonion;technology,"Joe Biden calls game developers ""little creeps"" who make titles that ""teach you how to kill""",train
+31186,2,1,OldSchoolCool,"Burlington Mayor Bernie Sanders picks up trash on his own in a public park after being elected in 1981, his first electoral victory",val
+31237,2,2,OldSchoolCool;travel,"Rick Steves: ""Here I am, heading off to Europe the day after high school graduation in 1973 — with a budget of $3 a day, a ten-week Eurail pass in my pocket, and the biggest backpack I could find, jam-packed. I came home with no money, a malnourished body, and an enduring love of Europe.""",train
+31539,2,1,OldSchoolCool,"Children’s motor wheel, 1927",val
+31833,2,1,OldSchoolCool,All Star Game. San Diego 1992,train
+32105,2,1,personalfinance,I made a spreadsheet for people who don't know how to budget!,test
+32655,2,1,personalfinance,Tax Filing Software Megathread: A comprehensive list of tax filing resources,train
+32794,2,1,personalfinance,"If you haven't filed your US Federal tax return yet because you owe and can't pay, file it by June 14 to avoid the higher late-filing penalty.",train
+33527,2,2,pics;travel,"My picture from my Airbnb in Cairo, Egypt",train
+34083,2,1,relationship_advice,"UPDATE: my son and his ""friend"" are a couple. How do I let them know it's okay?",train
+34572,2,1,relationship_advice,[Update] Family left me (18M) when they thought I wasn't my dad's son but now they want to get back in touch,train
+34969,2,2,science;worldnews,"MMR vaccine does not cause autism, another study confirms",test
+34975,2,2,science;todayilearned,"Venom from honeybees has been found to rapidly kill aggressive and hard-to-treat breast cancer cells, finds new Australian research. The study also found when the venom's main component was combined with existing chemotherapy drugs, it was extremely efficient at reducing tumour growth in mice.",train
+35014,2,2,science;space,‘We’ve Never Seen Anything Like This Before:’ Black Hole Spews Out Material Years After Shredding Star,train
+35309,2,2,UpliftingNews;science,"An ‘EpiPen’ for spinal cord injuries, an injection of nanoparticles that can prevent the body’s immune system from overreacting to trauma, potentially preventing some spinal cord injuries from resulting in paralysis, has been demonstrated successfully in mice, without the side effects of steroids.",train
+35704,2,2,UpliftingNews;science,"Scientists have created ""golden"" bananas rich in vitamin A to fight vitamin A deficiency in Uganda.",train
+37922,2,1,sports,Lightning Goaltender Andrei Vasilevskiy looks between his opponent's legs to locate puck and make behind the back glove save,train
+37930,2,1,sports,Good Sportsmanship,train
+37965,2,1,sports,Feeling a rookies's heartbeat before his debut,train
+37981,2,1,sports,The best part of the Superbowl,train
+38006,2,1,sports,Sportsmanship,train
+38171,2,1,sports,"Hopkins lacrosse executes a perfect ""hidden ball trick"" to score against Navy.",train
+38332,2,1,sports,One of the best hockey goals I've ever seen,train
+38849,2,2,UpliftingNews;sports,Michael Jordan donates $10 Million to Make-A-Wish for 60th birthday. Largest donation ever received from an individual in the organization's 43-year history.,train
+38886,2,2,UpliftingNews;technology,"The CEO of cosmetics retailer Lush says he's 'happy to lose' $13 million by deleting Facebook, TikTok, Snapchat accounts over teen mental-health harms",train
+38942,2,1,technology,"I know you’re tired of hearing about net neutrality. I’m tired of writing about it. But the Senate is about to vote, and it’s time to pay attention",train
+39043,2,2,technology;television,Leaked Video Shows FCC Chair Ajit Pai Roasting Himself With 'Jokes' About Being a Verizon Shill,train
+39478,2,2,UpliftingNews;technology,The FTC Votes Unanimously to Enforce Right to Repair,train
+39529,2,2,technology;worldnews,Bing Censors Image Search for 'Tank Man' Even in US,test
+39802,2,2,technology;worldnews,Twitter shuts down 30 sites dedicated to saving politicians' deleted tweets,train
+39838,2,2,television;videos,The Iguana Scene From Last Night’s Planet Earth II Could Be Greatest Tv Moment Ever,train
+40272,2,2,television;worldnews,'South Park' Scrubbed From Chinese Internet After Critical Episode ‘Band In China’,train
+40485,2,2,television;todayilearned,"Emilia Clarke, of “Game of Thrones,” on Surviving Two Life-Threatening Aneurysms",train
+40631,2,2,UpliftingNews;television,"LeVar Burton to Guest Host ‘Jeopardy!’; George Stephanopoulos, Robin Roberts, David Faber and Joe Buck Close Out Lineup",test
+41852,2,1,todayilearned,"TIL: Laurence Tureaud named himself professionally as Mr. T because he hated how his father, uncle, and brother who returned from Vietnam, were disrespectfully called ""boy"" by whites. He wanted the first word from everybody's mouth to be ""Mister"" when speaking to him.",train
+41880,2,1,todayilearned,"TIL that Jimmy Carter is the longest-lived president, the longest-retired president, the first president to live forty years after their inauguration, and the first to reach the age of 95.",train
+41893,2,2,UpliftingNews;todayilearned,"TIL a man falsely imprisoned for 10 years spent most of his time at the library to study law and prove his innocence, and then became a lawyer to help free other people who have been falsely convicted.",train
+42500,2,1,todayilearned,"TIL many people believed Abraham Lincoln was ugly, including himself. Once, when he was accused of being “two-faced” during a debate, he replied, “If I had two faces, would I be showing you this one?”",train
+43775,2,2,UpliftingNews;worldnews,Amazon tribe wins legal battle against oil companies. Preventing drilling in Amazon Rainforest,train
+43779,2,2,UpliftingNews;worldnews,Spain makes it a crime for pro-lifers to harass people outside abortion clinics,val
+43854,2,1,UpliftingNews,Chile Just Converted 11 Million Acres Into New National Parks,test
+45231,2,1,videos,Carl Sagan debunks flat Earthers using nothing more than a piece of cardboard.,train
+43919,2,2,UpliftingNews;worldnews,Doctor Runs 22 Miles Wearing Face Mask to Show it Doesn't Cut Oxygen Levels,train
+43992,2,2,UpliftingNews;worldnews,All 48 London Bridge attack victims who made it to hospital have survived,train
+44268,2,2,UpliftingNews;worldnews,Mexican scientist cures the Human Papilloma Virus,train
+44665,2,2,UpliftingNews;worldnews,"Ontario new math curriculum to introduce coding, personal finance starting in Grade 1",train
+44690,2,2,UpliftingNews;worldnews,Scotland bans companies based in tax havens from accessing coronavirus bailout money,train
+44744,2,1,videos,"Former Facebook exec: ""I think we have created tools that are ripping apart the social fabric of how society works. The short-term, dopamine-driven feedback loops we’ve created are destroying how society works. No civil discourse, no cooperation; misinformation, mistruth. You are being programmed""",train
+2939,2,1,askscience,"If hand sanitizer kills 99.99% of germs, then won't the surviving 0.01% make hand sanitizer resistant strains?",test
+44755,2,1,videos,Rick Astley - Never Gonna Give You Up sped up every time he says Never,train
+44780,2,1,videos,"14 years ago, The ""Numa Numa"" video was uploaded to newgrounds. 26% of the human population was born during or after 2004, meaning that a quarter of the world was born after this video was uploaded.",val
+44865,2,1,videos,Courtney Love Warning Actresses of Harvey Weinstein in 2005,train
+44945,2,1,videos,BJ Novak highlighting how Shrinkflation is real by showing how Cadbury shrunk their Cadbury Eggs over the years,train
+45021,2,1,videos,That Video The Church Of Scientology Tried To Take Down Where Tom Cruise Salutes A Portrait Of Its Dead Founder,train
+3930,2,1,aww,Bunnies flop over when they feel completely safe,train
+45165,2,1,videos,This video of a Japanese fisherman never fails to motivate me,val
+128,2,1,anime,Your Name in Real Life,train
+48028,2,1,WritingPrompts,"[WP] You ate your last apple almost a full day ago. The second hand on the clock creeps closer and closer to the 24-hour mark. Holed up in a cabin you ready your shotgun. You can feel them out there, waiting, watching. The Doctors.",train
+45363,2,1,videos,Jack Black Attempts To Sing Korean Pop Songs While Korean Guys Attempt To Guess The Song,train
+45792,2,1,wholesomememes,Good teacher,train
+45909,2,1,wholesomememes,Merry Christmas,train
+45919,2,1,wholesomememes,Boys will be boys,test
+45946,2,1,wholesomememes,Thanks mom!,test
+45965,2,1,wholesomememes,This is the way,train
+45983,2,1,wholesomememes,What a nice moment,train
+45984,2,1,wholesomememes,It's nice to be nice.,train
+45985,2,1,wholesomememes,Happy Birthday Bob Ross,train
+3951,2,2,aww;sports,Everyone needs a friend like #50,val
+46227,2,1,wholesomememes,"Love you, Dad",train
+46256,2,1,wholesomememes,Wholesome Dad,train
+47659,2,1,WritingPrompts,"[WP] All of the ""#1 Dad"" mugs in the world change to show the actual ranking of Dads suddenly.",train
+47697,2,1,WritingPrompts,"[WP] When offered one wish, you jokingly said that you want to fire proof. You are disappointed to discover that fire still burns you. When you accidentally lit the company breakroom on fire, your boss just laughed it off and you began your new career as the person who can't be fired, ever.",val
+4023,2,1,aww,"This little baby deer got so scared crossing the road from seeing the car approaching, it dropped down in the middle of the road and wouldn't move. After stopping and turning the car off to help them calm down, the mama deer cautiously came to the rescue.",test

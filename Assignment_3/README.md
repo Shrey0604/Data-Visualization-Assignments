@@ -1,18 +1,13 @@
 # DAS732 Assignment 3 · Reddit visual analytics
 
-The shared question concerns discussion patterns, engagement profiles, and comment-count estimation among Reddit’s all-time top posts. Task 2 compares absolute and subreddit-relative engagement profiles at the individual-post level.
+**Team Silica.** The shared question concerns discussion patterns, engagement profiles, and comment-count estimation among Reddit’s all-time top posts. Each task is self-contained in its own folder, with its own report section, images, code, notes and demo.
 
-**Task 2 is done and ready for team submission.** The final review reproduced all 35 analysis tables in a fresh Python environment, regenerated all seven analytical figures from those tables, and verified the report links and 1:42 captioned demo.
+| Task | Owner | Folder | Report section | Images |
+| --- | --- | --- | --- | --- |
+| 1 · Statistical analysis: content-type contrasts within communities | Parthsarathi Samanta | [task1_statistics/](task1_statistics/README.md) | [task1_statistics.md](task1_statistics/report/task1_statistics.md) | [images/](task1_statistics/images/) |
+| 2 · Post-level clustering: absolute vs subreddit-relative engagement profiles | Sidhanth Prabhu | [task2_clustering/](task2_clustering/README.md) | [task2.md](task2_clustering/report/task2.md) | [images/](task2_clustering/images/) ([index](task2_clustering/images/FIGURE_INDEX.md)) |
+| 3 · Supervised regression of log1p(comments) with an evidence-driven feedback loop | Shrey Modi | [task3_prediction/](task3_prediction/README.md) | [task3.md](task3_prediction/report/task3.md) | [images/](task3_prediction/images/) ([index](task3_prediction/report/figure_index.md)) |
 
-| Location | Contents |
-| --- | --- |
-| [report/task2.md](report/task2.md) | Report section with methods, results, and figure captions |
-| [images/task2/](images/task2/) | [Figure index](images/task2/FIGURE_INDEX.md), report figures, appendix diagnostics, and Task 2 workflow diagram |
-| [task2_clustering/](task2_clustering/README.md) | Setup, reproduction, and combined-workflow instructions |
-| [task2_clustering/src/](task2_clustering/src/) | Clustering pipeline, figure renderer, workflow renderer, and demo builder |
-| [task2_clustering/data/processed/](task2_clustering/data/processed/) | Feature matrices, [post-to-cluster mapping](task2_clustering/data/processed/post_clusters.csv), and validation and figure tables |
-| [task2_clustering/notes/](task2_clustering/notes/) | Feedback log and viva notes |
-| [task2_clustering/demo/](task2_clustering/demo/) | Captioned video and presenter script |
-| [task2_clustering/workflow/](task2_clustering/workflow/) | Verified Task 2 steps for the combined workflow diagram |
+Every pipeline reads the [canonical A1 CSV](../Assignment_1/data/processed/reddit_top_posts_clean.csv) unchanged and keeps the post `id` as the join key. The video running order and delivery spec are in [VIDEO_ASSEMBLY.md](VIDEO_ASSEMBLY.md).
 
-The pipeline uses the [canonical A1 CSV](../Assignment_1/data/processed/reddit_top_posts_clean.csv). Team assembly still requires the combined workflow with verified steps from the remaining tasks, final figure numbering, and the [A1 report appendix](../Assignment_1/report/DV_Assignment_1.pdf).
+Team assembly still requires the combined workflow diagram with verified steps from all three tasks, final figure numbering, and the [A1 report appendix](../Assignment_1/report/DV_Assignment_1.pdf).

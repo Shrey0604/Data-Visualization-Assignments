@@ -1,0 +1,13 @@
+model,cells,n_cells,n_abs_ge_0.2,mean_abs_cell_resid
+Ridge,subreddit × type,86,9,0.0876228301701847
+Ridge,subreddit × era,203,42,0.1437951351851075
+Ridge,subreddit × question,60,3,0.03729646538609445
+Ridge,year (2014-24),11,2,0.10871071448765383
+Ridge v2,subreddit × type,86,0,0.003151277228939476
+Ridge v2,subreddit × era,203,11,0.06827069467225937
+Ridge v2,subreddit × question,60,0,0.002956963659115298
+Ridge v2,year (2014-24),11,0,0.03438375583156799
+HGB,subreddit × type,86,0,0.02170967782053652
+HGB,subreddit × era,203,3,0.04343488844645972
+HGB,subreddit × question,60,1,0.01995003764105112
+HGB,year (2014-24),11,0,0.007976299940490962

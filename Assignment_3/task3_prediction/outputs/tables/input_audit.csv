@@ -1,0 +1,13 @@
+column,dtype,n_missing,n_unique,min,max
+id,str,0,49266,,
+subreddit,str,0,50,Art,worldnews
+post_type,str,0,4,image,video
+title,str,0,48875,,
+title_len,int64,0,300,1,300
+is_question,int64,0,2,0,1
+is_nsfw,int64,0,2,0,1
+created_dt,datetime64[us],0,49263,2011-09-27 04:17:32,2024-09-11 07:13:13
+year,int64,0,14,2011,2024
+month,int64,0,12,1,12
+hour_utc,int64,0,24,0,23
+num_comments,int64,0,7575,0,73733
