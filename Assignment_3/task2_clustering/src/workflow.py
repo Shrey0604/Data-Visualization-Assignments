@@ -103,4 +103,4 @@ if __name__ == "__main__":
     if args.combined and (len(args.records) != 3 or not args.output):
         parser.error("--combined requires three verified task records and an explicit --output.")
     records = load_records(args.records or [TASK / "workflow/workflow_task2.json"])
-    render(records, args.output or TASK.parent / "images/task2/task2_workflow.png")
+    render(records, args.output or TASK / "images/task2_workflow.png")

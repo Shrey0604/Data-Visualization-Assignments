@@ -273,7 +273,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=SOURCE)
     parser.add_argument("--tables", type=Path, default=TASK / "data/processed")
-    parser.add_argument("--images", type=Path, default=TASK.parent / "images/task2")
+    parser.add_argument("--images", type=Path, default=TASK / "images")
     args = parser.parse_args()
     with threadpool_limits(limits=1):
         run(args.input.resolve(), args.tables, args.images)

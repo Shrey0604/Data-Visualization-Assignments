@@ -9,21 +9,23 @@ from matplotlib.font_manager import findfont
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 TASK = Path(__file__).resolve().parents[1]
-IMAGES = TASK.parent / "images/task2"
+IMAGES = TASK / "images"
 SIZE = (1600, 900)
 SCENES = [
     (12, "What engagement profiles recur across top posts?", "task2_workflow.png",
-     "49,266 posts across 50 subreddits. We compare absolute engagement with engagement relative to each subreddit’s top-post list."),
-    (18, "Three profiles distinguish two higher-comment modes", "task2_F2_model_and_pca.png",
-     "We fit on four scaled features. Two and three clusters have similar silhouettes. Three reveals a discussion-heavy, lower-consensus group alongside a high-spread group."),
-    (18, "Subreddit baselines drive the feedback decision", "task2_F1_feature_evidence.png",
-     "87.6% of log-score variation is between subreddit means. We subtract community medians on all four transformed features and rescale. The share falls to 6.7%."),
-    (17, "Subreddits spread across the centered profiles", "task2_F3_composition.png",
-     "99.5% of r/memes posts start in A2. After centering, 53.2% are in B1, 17.9% in B2 and 28.8% in B3. Subreddit AMI falls from 0.180 to 0.006."),
-    (21, "Similar comment counts, different engagement", "task2_F4_profiles_and_changes.png",
-     "B2 and B3 have about 1,700 median comments and differ in relative spread and consensus. r/memes post jnwxws scores 195,197, has 795 comments, and moves from A2 to B1."),
-    (16, "The new features answer a relative question", "task2_A3_sensitivity.png",
-     "Silhouette is 0.314 in absolute space and 0.231 in centered space. Membership depends on crossposts. Both fits use observed comments, so the labels would leak the prediction target."),
+     "49,266 posts across 50 subreddits. We compare absolute engagement with engagement relative to each subreddit’s own top-post list."),
+    (16, "Iteration 1: three absolute profiles", "task2_F2_model_and_pca.png",
+     "K-means on four scaled features: score, comments, upvote ratio, crossposts. k=3 separates a lower-volume, a high-score high-spread and a discussion-heavy group."),
+    (16, "Feedback: the clusters sort communities", "task2_F1_feature_evidence.png",
+     "87.6% of log-score variation is between subreddits. We subtract each subreddit’s median on every feature, rescale and refit."),
+    (14, "Centering does what it was built to do", "task2_F3_composition.png",
+     "r/memes goes from 99.5% in one cluster to a three-way split. Subreddit AMI falls from 0.180 to 0.006. That confirms the transform; it is not the finding."),
+    (20, "Same comment counts, different reasons", "task2_F4_profiles_and_changes.png",
+     "B2 and B3 both have about 1,700 median comments. B2 is contested: more comments and a much lower upvote ratio than its community. B3 is widely shared: higher score, comments and crossposts."),
+    (20, "Post-age check: crossposting arrived in 2017", "task2_F5_time_check.png",
+     "B2 held 61% of pre-2018 posts. With baselines per subreddit and period, the contested profile survives (upvote ratio −1.63 z) but its low spread was an old-post effect."),
+    (12, "Validation and limits", "task2_A3_sensitivity.png",
+     "Silhouette 0.31 absolute, 0.23 centered: overlapping regions, not sharp types. Labels use observed comments, so they would leak Task 3’s target."),
 ]
 
 

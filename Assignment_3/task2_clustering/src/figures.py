@@ -290,6 +290,6 @@ if __name__ == "__main__":
     task = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tables", type=Path, default=task / "data/processed")
-    parser.add_argument("--images", type=Path, default=task.parent / "images/task2")
+    parser.add_argument("--images", type=Path, default=task / "images")
     args = parser.parse_args()
     make_figures(args.tables, args.images)

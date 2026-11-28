@@ -3,9 +3,9 @@
   "prepare": "Log-transform counts and standardize four engagement measures.",
   "analysis_1": "K-means in four dimensions. Compare k, sizes and seed stability.",
   "visual_1": "Inspect PCA, profiles, subreddit composition and variance shares.",
-  "evidence": "Subreddit means account for 87.6% of log-score variance.",
+  "evidence": "Clusters sort communities: subreddit means hold 87.6% of log-score variance.",
   "transform": "Subtract each subreddit median from each transformed feature. Rescale.",
-  "analysis_2": "Refit K-means. Check stability, overlap and sensitivity.",
-  "visual_2": "Compare profiles, composition and membership by post ID.",
-  "finding": "Community association falls. The new labels describe relative engagement."
+  "analysis_2": "Refit K-means. Check stability, sensitivity and post age.",
+  "visual_2": "Compare profiles, membership and cluster mix by period.",
+  "finding": "Contested vs widely shared posts separate. Low spread was a pre-2018 effect."
 }
