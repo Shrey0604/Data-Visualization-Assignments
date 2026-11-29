@@ -1,4 +1,4 @@
-"""Build Person 1's tables, input audit and figures from the canonical A1 CSV."""
+"""Build tables, input audit and figures from the canonical A1 CSV."""
 
 import argparse
 from hashlib import sha256

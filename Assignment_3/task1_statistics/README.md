@@ -19,8 +19,8 @@ Validation used the canonical data from repository revision `9774a498e13256571a2
 
 - [Person 1 report section](report/task1_statistics.md) with four embedded figures and captions.
 - [Shared data contract](data_contract.md) for measures and joins.
-- [Preprocessing log](preprocessing_log.md) and [feedback log](feedback_log.md).
-- [Demo segment](demo_script.md) and [viva notes](viva_notes.md).
+- [Preprocessing log](preprocessing_log.md)
+
 
 ## Output tables
 

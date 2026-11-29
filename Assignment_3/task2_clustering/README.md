@@ -1,6 +1,6 @@
 # DAS732 A3 · Task 2 post-level clustering
 
-Start with the [report section](report/task2.md), [feedback log](notes/feedback_log.md), and [figure index](images/FIGURE_INDEX.md). The figure index links five report figures, three appendix diagnostics and the task workflow. The [demo script](demo/demo_segment.md), [captioned demo](demo/task2_demo.mp4), and [viva notes](notes/viva_notes.md) cover the same analysis.
+Start with the [report section](report/task2.md), and [figure index](images/FIGURE_INDEX.md). The figure index links five report figures, three appendix diagnostics and the task workflow.
 
 ## Reproduce
 
@@ -27,16 +27,3 @@ The pipeline reads `Assignment_1/data/processed/reddit_top_posts_clean.csv` and 
 | `year_feature_summary.csv`, `period_*.csv`, `centered_profiles_by_period.csv` | Post-age check: crosspost and upvote-ratio trends by year, cluster mix and AMI by period, and the subreddit × period refit (C1–C3) with its profiles, transitions and stability. |
 | `*_selected_silhouette.csv`, `silhouette_sample_ids.csv`, `*_spearman.csv`, `feature_ecdf.csv`, `input_quantiles.csv` | Figures’ supporting inputs and the shared evaluation IDs. |
 
-## Combined workflow handoff
-
-The cloned repository contained A1 and A2. The A3 brief was supplied as `../DAS732_T1-26-27_A3.pdf` relative to the clone. A shared A3 report, global figure numbering, and the other two members’ completed feedback steps were unavailable. The report section and figures use Task 2 identifiers until integration. The brief asks for the A1 report as an appendix to the group submission.
-
-Use [workflow_task2.json](workflow/workflow_task2.json) as the schema for each teammate’s verified record. Each record needs the first preparation, analysis and visualization steps, an actual observation, the resulting transformation, the second analysis and visualization steps, and the resulting finding. The evidence should include a concrete observation or computed value. Keep node text short enough for the labels. If the second iteration uses visualization alone, describe its actual analytical checks. When both records arrive, render the team figure with the three records and add its final number and caption to the team index.
-
-```sh
-python Assignment_3/task2_clustering/src/workflow.py --combined \
-  /path/to/task1.json Assignment_3/task2_clustering/workflow/workflow_task2.json /path/to/task3.json \
-  --output Assignment_3/images/team_workflow.png
-```
-
-The rendered [Task 2 workflow](images/task2_workflow.png) already shows the two iterations and the **Feedback loop** label.

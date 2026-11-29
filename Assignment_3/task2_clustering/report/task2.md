@@ -85,4 +85,4 @@ The selected silhouettes are 0.314 in absolute space and 0.231 in centered space
 
 These profiles describe the top tail of 50 subreddits as collected in September 2024. They reflect which posts made each top list, how long each post had to accumulate engagement, and the geometry imposed by scaling and K-means. Subreddit-by-period cells range from 4 to 984 posts, and five of the 98 cells hold fewer than 20, so those baselines are noisy. Seed ARI measures optimizer sensitivity on this fixed corpus, not generalization to new posts. Observed comments enter both fits, and the baselines use the full corpus. These labels would therefore leak the target if used as inputs to Task 3’s comment-count model.
 
-Supporting views and the figure-to-table map are in the [figure index](../images/FIGURE_INDEX.md). The transformation and its checks are logged in the [feedback log](../notes/feedback_log.md).
+Supporting views and the figure-to-table map are in the [figure index](../images/FIGURE_INDEX.md). 
