@@ -64,20 +64,21 @@ Each task produces its figures, tables, and intermediate outputs independently. 
 ```
 Assignment_3/
 ├── README.md                               # This file
-├── .gitignore
-├── DAS732_T1-26-27_A3.pdf                  # Assignment brief
 ├── DAS732_A3_Team_Silica_IEEE_Report.pdf    # Team report (IEEE format)
-├── task1_statistics/                        # Statistical analysis (Person 1)
+├── DAS732-T1-26-27-AI-Disclosure-Statement_BT2024027.docx
+├── DAS732-T1-26-27-AI-Disclosure-Statement_BT2024083.docx
+├── DAS732-T1-26-27-AI-Disclosure-Statement_BT20240125.docx
+├── task1_statistics/                        # Statistical analysis
 │   ├── run_analysis.py
 │   ├── contrasts.py
 │   ├── figures.py
 │   ├── report/, images/, tables/
 │   └── ...
-├── task2_clustering/                        # Post-level clustering (Person 2)
+├── task2_clustering/                        # Post-level clustering 
 │   ├── src/run.py, figures.py, time_check.py, workflow.py
 │   ├── report/, images/, data/processed/
 │   └── ...
-└── task3_prediction/                        # Supervised regression (Person 3)
+└── task3_prediction/                        # Supervised regression
     ├── run_all.py
     ├── src/ (01–07 pipeline scripts + config/lib/models)
     ├── tests/, report/, images/, outputs/, logs/
